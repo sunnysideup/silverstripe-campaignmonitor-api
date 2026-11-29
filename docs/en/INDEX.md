@@ -94,3 +94,7 @@ class MyCampaignMonitor extends CampaignMonitorAPIConnectorBase
 ### more examples:
 
 please visit: https://github.com/sunnysideup/silverstripe-campaignmonitor/tree/master/src/Api/Traits
+
+## Outstanding issues (Silverstripe 6 review)
+
+- composer.json: suggested `campaignmonitor/campaignmonitor` not found on Packagist / no SS6 version; left in `suggest` (minor, optional).
