@@ -28,9 +28,6 @@
       "url": "git@github.com:dnadesign/createsend-php.git"
     }
   ],
-  "suggest": {
-    "campaignmonitor/campaignmonitor": "The campaign monitor kitchen sink"
-  },
   "autoload": {
     "psr-4": {
       "Sunnysideup\\CampaignMonitorApi\\": "src/"
