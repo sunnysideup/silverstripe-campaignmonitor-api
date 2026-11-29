@@ -19,7 +19,7 @@
     }
   ],
   "require": {
-    "campaignmonitor/createsend-php": "dev-master",
+    "campaignmonitor/createsend-php": "*",
     "silverstripe/recipe-cms": "^6.0"
   },
   "repositories": [
